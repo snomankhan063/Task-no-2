@@ -1,0 +1,6 @@
+{
+  "name": "Bright Future School — Events",
+  "description": "A modern, clean, and responsive school events portal to discover upcoming sports, competitions, workshops, and club activities, view details, and register.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

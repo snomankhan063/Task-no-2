@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bright Future School — Events</title>
+  <meta name="description" content="Explore upcoming sports, competitions, workshops, club activities, and special events at Bright Future School.">
+  
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Bright Future School — Events">
+  <meta property="og:description" content="Explore upcoming sports, competitions, workshops, club activities, and special events at Bright Future School.">
+  <meta property="og:type" content="website">
+
+  <!-- Vanilla Stylesheet -->
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- =========================================================================
+       1. Header & Navigation
+       ========================================================================= -->
+  <header class="site-header" id="main-header">
+    <div class="container header-container">
+      <!-- School Logo & Brand -->
+      <a href="#home" class="brand-link" id="brand-link" aria-label="Bright Future School Events Home">
+        <div class="school-logo-badge" id="school-logo">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+            <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">Bright Future School</span>
+          <span class="brand-subtitle">Events Portal</span>
+        </div>
+      </a>
+
+      <!-- Navigation Menu -->
+      <nav class="site-nav" id="site-nav" aria-label="Main Navigation">
+        <ul class="nav-list" id="nav-list">
+          <li><a href="#home" class="nav-link active" id="nav-home">Home</a></li>
+          <li><a href="#events" class="nav-link" id="nav-events">Events</a></li>
+          <li><a href="#about" class="nav-link" id="nav-about">About</a></li>
+          <li>
+            <button class="nav-btn-registrations" id="btn-my-registrations" aria-label="View My Registrations">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <polyline points="16 11 18 13 22 9"/>
+              </svg>
+              <span>My Registrations</span>
+              <span class="nav-badge-count" id="reg-count-badge" style="display: none;">0</span>
+            </button>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Mobile Hamburger Toggle -->
+      <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- =========================================================================
+       Hero Section
+       ========================================================================= -->
+  <section class="hero-section" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-tag" id="hero-tag">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+          </svg>
+          <span>Academic Year 2026 — 2027</span>
+        </div>
+        <h1 class="hero-title" id="hero-title">Discover What's Happening at School</h1>
+        <p class="hero-text" id="hero-description">
+          Explore upcoming sports, competitions, workshops, club activities, and special school events.
+        </p>
+        <div class="hero-actions" id="hero-actions">
+          <button class="btn btn-primary btn-lg" id="btn-explore-events">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <rect width="18" height="18" x="3" y="4" rx="2" ry="2"/>
+              <line x1="16" x2="16" y1="2" y2="6"/>
+              <line x1="8" x2="8" y1="2" y2="6"/>
+              <line x1="3" x2="21" y1="10" y2="10"/>
+            </svg>
+            <span>Explore Events</span>
+          </button>
+          <button class="btn btn-secondary btn-lg" id="btn-hero-featured">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+            </svg>
+            <span>View Featured Event</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       2. Featured Event Section
+       ========================================================================= -->
+  <section class="featured-section" id="featured-event">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <span class="section-eyebrow">Spotlight</span>
+          <h2 class="section-title">Featured School Event</h2>
+        </div>
+      </div>
+
+      <div class="featured-card" id="featured-card-box">
+        <!-- Visual & Countdown Column -->
+        <div class="featured-media" id="featured-media">
+          <span class="featured-badge">Featured Event</span>
+          
+          <div class="featured-illustration">
+            <div class="featured-icon-circle">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/>
+                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/>
+                <path d="M4 22h16"/>
+                <path d="M10 14.66V17c0 .55-.45 1-1 1H7c-.55 0-1-.45-1-1v-2.34"/>
+                <path d="M14 14.66V17c0 .55.45 1 1 1h2c.55 0 1-.45 1-1v-2.34"/>
+                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/>
+              </svg>
+            </div>
+          </div>
+
+          <!-- JavaScript Countdown Timer -->
+          <div class="countdown-box" id="featured-countdown">
+            <div class="countdown-label">Event Starts In</div>
+            <div class="countdown-grid">
+              <div class="countdown-item">
+                <span class="countdown-number" id="countdown-days">00</span>
+                <span class="countdown-unit">Days</span>
+              </div>
+              <div class="countdown-item">
+                <span class="countdown-number" id="countdown-hours">00</span>
+                <span class="countdown-unit">Hours</span>
+              </div>
+              <div class="countdown-item">
+                <span class="countdown-number" id="countdown-mins">00</span>
+                <span class="countdown-unit">Mins</span>
+              </div>
+              <div class="countdown-item">
+                <span class="countdown-number" id="countdown-secs">00</span>
+                <span class="countdown-unit">Secs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Featured Information Column -->
+        <div class="featured-body" id="featured-body">
+          <div>
+            <span class="featured-meta-pill">Sports Category</span>
+            <h3 class="featured-title" id="featured-title">Annual Sports Day 2026</h3>
+            
+            <div class="featured-info-list" id="featured-info-list">
+              <div class="info-row">
+                <span class="info-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>
+                </span>
+                <span>📅 <strong>September 15, 2026</strong></span>
+              </div>
+              <div class="info-row">
+                <span class="info-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                </span>
+                <span>🕐 <strong>9:00 AM – 3:00 PM</strong></span>
+              </div>
+              <div class="info-row">
+                <span class="info-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <span>📍 <strong>School Sports Ground</strong></span>
+              </div>
+            </div>
+
+            <p class="featured-desc" id="featured-description">
+              Join us for a fun-filled day of sports, competitions, and activities for students. Cheer for your house and participate in athletic heats!
+            </p>
+          </div>
+
+          <div class="featured-footer">
+            <button class="btn btn-primary btn-lg" id="btn-view-featured">
+              <span>View Event</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       3 & 4. Upcoming Events & Filters Section
+       ========================================================================= -->
+  <section class="events-section" id="events">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <span class="section-eyebrow">Explore Schedule</span>
+          <h2 class="section-title">Upcoming Events</h2>
+        </div>
+      </div>
+
+      <!-- Filter Controls & Search -->
+      <div class="events-toolbar" id="events-toolbar">
+        <div class="filter-group" id="filter-group" role="group" aria-label="Event category filters">
+          <button class="filter-btn active" data-category="All" id="filter-all">All</button>
+          <button class="filter-btn" data-category="Sports" id="filter-sports">Sports</button>
+          <button class="filter-btn" data-category="Workshops" id="filter-workshops">Workshops</button>
+          <button class="filter-btn" data-category="Competitions" id="filter-competitions">Competitions</button>
+          <button class="filter-btn" data-category="Clubs" id="filter-clubs">Clubs</button>
+        </div>
+
+        <div class="search-wrap">
+          <span class="search-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          </span>
+          <input type="text" class="search-input" id="search-events-input" placeholder="Search events by title or venue..." aria-label="Search events">
+        </div>
+      </div>
+
+      <!-- Events Grid Container -->
+      <div class="events-grid" id="events-grid">
+        <!-- Rendered dynamically by script.js -->
+      </div>
+
+      <!-- 7. Empty State (Visible when 0 events match filter) -->
+      <div class="empty-state" id="empty-state" style="display: none;">
+        <div class="empty-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        </div>
+        <h3 class="empty-title">No Events Found</h3>
+        <p class="empty-text">There are currently no upcoming events in this category.</p>
+        <button class="btn btn-primary" id="btn-reset-filter">View All Events</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       About Section
+       ========================================================================= -->
+  <section class="about-section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <span class="section-eyebrow">About Bright Future School</span>
+          <h3>Fostering Leadership, Creativity & Sportsmanship</h3>
+          <p>
+            At Bright Future School, co-curricular events and extracurricular clubs form an essential part of student development. Our events provide hands-on platforms for students to collaborate, build character, and discover lifelong passions.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-box">
+              <div class="highlight-num">25+</div>
+              <div class="highlight-label">Annual School Events</div>
+            </div>
+            <div class="highlight-box">
+              <div class="highlight-num">100%</div>
+              <div class="highlight-label">Student Participation</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-card-panel">
+          <h4>Event Coordinator Office</h4>
+          <p>Have questions about event guidelines, registration, or volunteer opportunities? Reach out to our campus activities desk.</p>
+          <ul class="school-contact-list">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Student Activities Center, Building B</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span>events@brightfutureschool.edu</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span>(555) 234-5678 (Ext. 204)</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       Footer
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col-brand">
+          <div class="footer-brand-title">Bright Future School</div>
+          <p>Inspiring excellence, cultivating curiosity, and empowering students through diverse academic and cultural experiences.</p>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Quick Navigation</div>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#events">Upcoming Events</a></li>
+            <li><a href="#featured-event">Featured Event</a></li>
+            <li><a href="#about">About Our School</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Event Categories</div>
+          <ul class="footer-links">
+            <li><a href="#events">Sports & Athletics</a></li>
+            <li><a href="#events">Workshops & STEM</a></li>
+            <li><a href="#events">Competitions & Quizzes</a></li>
+            <li><a href="#events">Clubs & Performing Arts</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Bright Future School. All rights reserved.</p>
+        <p>School Events Portal — Built with HTML, CSS & JavaScript</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       5. Event Details Modal Overlay
+       ========================================================================= -->
+  <div class="modal-overlay" id="details-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box" id="details-modal-content">
+      <!-- Populated dynamically via script.js -->
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       6. Event Registration Modal Overlay
+       ========================================================================= -->
+  <div class="modal-overlay" id="reg-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="reg-modal-heading">
+    <div class="modal-box">
+      <div class="modal-header-banner">
+        <span class="modal-banner-tag">Student Registration</span>
+        <button class="modal-close-btn" id="reg-modal-close" aria-label="Close registration modal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <!-- Form View -->
+        <div id="reg-form-view">
+          <h2 class="modal-title" id="reg-modal-heading">Event Registration</h2>
+
+          <div class="form-event-summary">
+            <span class="form-event-summary-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>
+            </span>
+            <div>
+              <div class="form-event-summary-title" id="reg-event-summary-name">Annual Sports Day 2026</div>
+              <div class="form-event-summary-sub" id="reg-event-summary-info">September 15, 2026 • School Sports Ground</div>
+            </div>
+          </div>
+
+          <form id="event-registration-form" novalidate>
+            <div class="form-group">
+              <label class="form-label" for="reg-student-name">
+                Student Name <span class="required">*</span>
+              </label>
+              <input type="text" class="form-input" id="reg-student-name" placeholder="e.g. Alex Johnson" required>
+              <div class="field-error-msg" id="error-student-name">Please enter the student's full name (at least 2 characters).</div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="reg-student-class">
+                Class / Grade <span class="required">*</span>
+              </label>
+              <select class="form-select" id="reg-student-class" required>
+                <option value="">Select your class/grade...</option>
+                <option value="Grade 6-A">Grade 6-A</option>
+                <option value="Grade 6-B">Grade 6-B</option>
+                <option value="Grade 7-A">Grade 7-A</option>
+                <option value="Grade 7-B">Grade 7-B</option>
+                <option value="Grade 8-A">Grade 8-A</option>
+                <option value="Grade 8-B">Grade 8-B</option>
+                <option value="Grade 9-A">Grade 9-A</option>
+                <option value="Grade 9-B">Grade 9-B</option>
+                <option value="Grade 10-A">Grade 10-A</option>
+                <option value="Grade 10-B">Grade 10-B</option>
+                <option value="Grade 11-Science">Grade 11 - Science</option>
+                <option value="Grade 11-Commerce">Grade 11 - Commerce</option>
+                <option value="Grade 11-Arts">Grade 11 - Arts</option>
+                <option value="Grade 12-Science">Grade 12 - Science</option>
+                <option value="Grade 12-Commerce">Grade 12 - Commerce</option>
+                <option value="Grade 12-Arts">Grade 12 - Arts</option>
+              </select>
+              <div class="field-error-msg" id="error-student-class">Please select your class / grade.</div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="reg-student-email">
+                Student / Parent Email <span class="required">*</span>
+              </label>
+              <input type="email" class="form-input" id="reg-student-email" placeholder="e.g. alex.j@student.brightfuture.edu" required>
+              <div class="field-error-msg" id="error-student-email">Please enter a valid email address.</div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="reg-event-name-input">Event Name</label>
+              <input type="text" class="form-input" id="reg-event-name-input" readonly style="background-color: var(--bg-subtle); color: var(--text-muted);">
+            </div>
+
+            <div style="margin-top: 1.75rem;">
+              <button type="submit" class="btn btn-primary btn-full btn-lg" id="btn-submit-registration">
+                <span>Register for Event</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Success Confirmation View -->
+        <div id="reg-success-view" class="success-view" style="display: none;">
+          <div class="success-icon-wrap">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </div>
+
+          <h2 class="success-title">Registration Successful!</h2>
+          <p class="success-subtitle">You have successfully registered for this event.</p>
+
+          <div class="success-details-card">
+            <div class="success-item">
+              <span class="success-item-label">Student Name</span>
+              <span class="success-item-val" id="success-student-name">—</span>
+            </div>
+            <div class="success-item">
+              <span class="success-item-label">Class / Grade</span>
+              <span class="success-item-val" id="success-student-class">—</span>
+            </div>
+            <div class="success-item">
+              <span class="success-item-label">Event</span>
+              <span class="success-item-val" id="success-event-name">—</span>
+            </div>
+            <div class="success-item">
+              <span class="success-item-label">Date</span>
+              <span class="success-item-val" id="success-event-date">—</span>
+            </div>
+            <div class="success-item">
+              <span class="success-item-label">Venue</span>
+              <span class="success-item-val" id="success-event-venue">—</span>
+            </div>
+            <div class="success-item">
+              <span class="success-item-label">Confirmation ID</span>
+              <span class="success-item-val" style="color: var(--accent-gold);" id="success-reg-id">—</span>
+            </div>
+          </div>
+
+          <button class="btn btn-primary btn-lg btn-full" id="btn-success-back">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>
+            <span>Back to Events</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       My Registrations Modal Overlay
+       ========================================================================= -->
+  <div class="modal-overlay" id="reg-list-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="reg-list-heading">
+    <div class="modal-box">
+      <div class="modal-header-banner">
+        <span class="modal-banner-tag">Student Records</span>
+        <button class="modal-close-btn" id="reg-list-modal-close" aria-label="Close modal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <h2 class="modal-title" id="reg-list-heading">My Event Registrations</h2>
+        <div id="reg-list-container">
+          <!-- Filled by script.js -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Vanilla Script -->
+  <script src="./script.js"></script>
+</body>
+</html>
